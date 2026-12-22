@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#070709"/>
+  <defs>
+    <linearGradient id="noirxGold" x1="120" y1="180" x2="392" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DF96"/>
+      <stop offset="48%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8C6A1D"/>
+    </linearGradient>
+    <linearGradient id="noirxSilver" x1="150" y1="88" x2="362" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#C8CED6"/>
+      <stop offset="100%" stop-color="#6F7682"/>
+    </linearGradient>
+  </defs>
+  <!-- Royal Three-Point Crown -->
+  <path d="M168 172L152 108L216 144L256 88L296 144L360 108L344 172H168Z" fill="url(#noirxSilver)"/>
+  <circle cx="152" cy="102" r="9" fill="#E5E9EF"/>
+  <circle cx="256" cy="82" r="11" fill="#FFFFFF"/>
+  <circle cx="360" cy="102" r="9" fill="#E5E9EF"/>
+  <rect x="166" y="180" width="180" height="14" rx="2" fill="url(#noirxSilver)"/>
+  <!-- Architectural N Monogram -->
+  <path d="M166 212H208L304 358V212H346V424H304L208 278V424H166V212Z" fill="url(#noirxGold)"/>
+</svg>

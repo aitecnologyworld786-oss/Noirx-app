@@ -1,0 +1,6 @@
+{
+  "name": "NOIRX Creative Studio",
+  "description": "All-in-one AI creative studio for multitrack video editing, 100+ filters and effects, photo grading, captions, audio mastering, and cross-platform PWA installation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
